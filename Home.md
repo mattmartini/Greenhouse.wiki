@@ -7,3 +7,5 @@ In the wiki are some images of the temperature control system in action along wi
 [Need for the PID controller](https://github.com/mattmartini/Greenhouse/wiki/Need-for-the-PID-controller)
 
 [Tuning the PID](https://github.com/mattmartini/Greenhouse/wiki/Tuning-the-PID)
+
+[Further Tuning](https://github.com/mattmartini/Greenhouse/wiki/More-Tuning)
