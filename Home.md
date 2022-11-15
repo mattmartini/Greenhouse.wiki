@@ -4,3 +4,5 @@ In the wiki are some images of the temperature control system in action along wi
 
 [Current System](https://github.com/mattmartini/Greenhouse/wiki/Current-System)
 
+[Need for the PID controller](https://github.com/mattmartini/Greenhouse/wiki/Need-for-the-PID-controller)
+
