@@ -11,3 +11,6 @@ Note that the heater is only on or off.  It does not really have variable power 
 
 ### Image
 ![Current System](https://user-images.githubusercontent.com/53050/201956245-598e1602-6814-4247-8983-ab18a47080e7.png)
+
+### New Dashboard layout
+![new layout](https://user-images.githubusercontent.com/53050/202097902-4c9a88fb-e0ec-46cb-b3bf-a172e74678d1.png)
