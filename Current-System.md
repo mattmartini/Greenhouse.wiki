@@ -9,7 +9,7 @@ Here we see the system is quiescent as the daytime temperature is above the goal
 
 Note that the heater is only on or off.  It does not really have variable power settings.  We simulate variable power by turning it on for a percentage of the cycle time.  
 
-### Image
+### Dashboard
 ![Current System](https://user-images.githubusercontent.com/53050/201956245-598e1602-6814-4247-8983-ab18a47080e7.png)
 
 ### New Dashboard layout
