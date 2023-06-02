@@ -13,7 +13,7 @@ In the wiki are some images of the temperature control system in action along wi
 
 ## Background Information
 
-last year I built a greenhouse for the olive trees because they were too big to bring into the house.  It worked well and the olive trees thrived over the winter.  This year I will have the olive, peach, and pear trees inside.
+Last year I built a greenhouse for the olive trees because they were too big to bring into the house.  It worked well and the olive trees thrived over the winter.  This year I will have the olive, peach, and pear trees inside.
 
 However I was not satisfied with the temperature control and decided to improve it this year.  To that end I built a system with a raspberry pi and some temperature sensors to control the heater instead of using its on board controls.  I used a PID controller (software) to regulate the output of the heater.
 
